@@ -1,2 +1,2 @@
-# kor_wedinv_letters
-A suite of conventional korean wedding invitation letters
+# kor_wedinv_messages
+A suite of conventional korean wedding invitation messages
